@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-11-30T08:43:05.305758+00:00",
+    "generated": "2026-12-01T02:37:00.585670+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -15,11 +15,11 @@
     ]
   },
   "warning": {
-    "score": 25.9,
-    "raw_score": 25.9,
+    "score": 25.6,
+    "raw_score": 25.6,
     "concurrence_bonus": 0,
     "status": "WATCH",
-    "headline": "MENA energy-flow disruption pressure is watch at 25.9/100.",
+    "headline": "MENA energy-flow disruption pressure is watch at 25.6/100.",
     "interpretation": "The index combines physical chokepoint and port-flow anomalies with independent market, sanctions and forward-weather evidence. It is a screening warning, not a price or conflict probability."
   },
   "components": {
@@ -283,18 +283,18 @@
           "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
         }
       ],
-      "source_collected_at": "2026-11-30T08:43:05.305758+00:00"
+      "source_collected_at": "2026-12-01T02:37:00.585670+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
-      "score": 35.5,
+      "score": 33.3,
       "status": "WATCH",
       "weight": 0.1,
       "available": true,
       "retained": false,
       "coverage": 30,
       "current_14d_weekly_equivalent": 12.25,
-      "anomaly_z": 0.65,
+      "anomaly_z": 0.37,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -311,7 +311,7 @@
             "network"
           ],
           "weight": 4,
-          "age": 7
+          "age": 8
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -328,7 +328,7 @@
             "designat"
           ],
           "weight": 4,
-          "age": 10
+          "age": 11
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -343,7 +343,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -361,7 +361,7 @@
             "network"
           ],
           "weight": 7.5,
-          "age": 12
+          "age": 13
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -378,7 +378,7 @@
             "network"
           ],
           "weight": 6,
-          "age": 12
+          "age": 13
         },
         {
           "title": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
@@ -394,7 +394,7 @@
             "designat"
           ],
           "weight": 4.5,
-          "age": 24
+          "age": 25
         },
         {
           "title": "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
@@ -410,7 +410,7 @@
             "designat"
           ],
           "weight": 4.5,
-          "age": 26
+          "age": 27
         },
         {
           "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
@@ -426,7 +426,7 @@
             "network"
           ],
           "weight": 4,
-          "age": 26
+          "age": 27
         },
         {
           "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
@@ -441,10 +441,10 @@
             "designat"
           ],
           "weight": 3,
-          "age": 26
+          "age": 27
         }
       ],
-      "source_collected_at": "2026-11-30T08:43:05.305758+00:00"
+      "source_collected_at": "2026-12-01T02:37:00.585670+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -550,11 +550,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-02T06:25:58.158160+00:00",
-      "score": 15.3,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-02T21:47:36.278330+00:00",
       "score": 11.9,
@@ -848,6 +843,11 @@
     {
       "generated": "2026-11-30T08:43:05.305758+00:00",
       "score": 25.9,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-01T02:37:00.585670+00:00",
+      "score": 25.6,
       "status": "WATCH"
     }
   ],
