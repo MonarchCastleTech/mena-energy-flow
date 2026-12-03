@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-02T03:04:14.533815+00:00",
+    "generated": "2026-12-03T07:49:57.111806+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 37.7,
-    "raw_score": 37.7,
+    "score": 41.1,
+    "raw_score": 41.1,
     "concurrence_bonus": 0,
     "status": "WATCH",
-    "headline": "MENA energy-flow disruption pressure is watch at 37.7/100.",
+    "headline": "MENA energy-flow disruption pressure is watch at 41.1/100.",
     "interpretation": "The index combines physical chokepoint and port-flow anomalies with independent market, sanctions and forward-weather evidence. It is a screening warning, not a price or conflict probability."
   },
   "components": {
@@ -63,7 +63,7 @@
           "latest": "2026-11-29"
         }
       ],
-      "source_collected_at": "2026-12-02T03:04:14.533815+00:00"
+      "source_collected_at": "2026-12-03T07:49:57.111806+00:00"
     },
     "energy_port_flow": {
       "key": "energy_port_flow",
@@ -244,11 +244,11 @@
           "latest": "2026-11-27"
         }
       ],
-      "source_collected_at": "2026-12-02T03:04:14.533815+00:00"
+      "source_collected_at": "2026-12-03T07:49:57.111806+00:00"
     },
     "energy_markets": {
       "key": "energy_markets",
-      "score": 6.2,
+      "score": 23.1,
       "status": "BASELINE",
       "weight": 0.2,
       "available": true,
@@ -259,11 +259,11 @@
         {
           "id": "DCOILBRENTEU",
           "label": "Brent crude",
-          "latest_date": "2026-11-24",
-          "latest_value": 91.8,
-          "change_pct": -1.23,
-          "robust_z": -0.02,
-          "score": 0,
+          "latest_date": "2026-12-01",
+          "latest_value": 98.28,
+          "change_pct": 7.06,
+          "robust_z": 1.1,
+          "score": 24.1,
           "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
@@ -277,7 +277,7 @@
           "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
         }
       ],
-      "source_collected_at": "2026-12-02T03:04:14.533815+00:00"
+      "source_collected_at": "2026-12-03T07:49:57.111806+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -286,11 +286,26 @@
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 30,
+      "coverage": 31,
       "current_14d_weekly_equivalent": 5.5,
-      "anomaly_z": -0.93,
+      "anomaly_z": -0.73,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [
+        {
+          "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+          "action": "Iran-related Designation",
+          "date": "2026-12-02",
+          "url": "https://home.treasury.gov/news/press-releases/sb0702/",
+          "region_terms": [
+            "iran"
+          ],
+          "energy_terms": [],
+          "action_terms": [
+            "designat"
+          ],
+          "weight": 3,
+          "age": 1
+        },
         {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
           "action": "Iran-related Designations",
@@ -305,7 +320,7 @@
             "network"
           ],
           "weight": 4,
-          "age": 9
+          "age": 10
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -322,7 +337,7 @@
             "designat"
           ],
           "weight": 4,
-          "age": 12
+          "age": 13
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -337,7 +352,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 13
+          "age": 14
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -355,7 +370,7 @@
             "network"
           ],
           "weight": 7.5,
-          "age": 14
+          "age": 15
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -372,7 +387,7 @@
             "network"
           ],
           "weight": 6,
-          "age": 14
+          "age": 15
         },
         {
           "title": "Operation Economic Outcast Sanctions Eight Canadian Money Services Businesses Enabling Iranian Regime",
@@ -388,7 +403,22 @@
             "designat"
           ],
           "weight": 4.5,
-          "age": 26
+          "age": 27
+        },
+        {
+          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
+          "action": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+          "date": "2026-11-04",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
+          "region_terms": [
+            "iran"
+          ],
+          "energy_terms": [],
+          "action_terms": [
+            "designat"
+          ],
+          "weight": 3,
+          "age": 29
         },
         {
           "title": "U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime",
@@ -404,7 +434,7 @@
             "designat"
           ],
           "weight": 4.5,
-          "age": 28
+          "age": 29
         },
         {
           "title": "Operation Economic Outcast Targets Global Maritime Fraud Network Supporting Iranian Regime",
@@ -420,29 +450,14 @@
             "network"
           ],
           "weight": 4,
-          "age": 28
-        },
-        {
-          "title": "Disrupting Iran's Pursuit of Man-Portable Air-Defense Systems",
-          "action": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-          "date": "2026-11-04",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems-fact-sheet/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat"
-          ],
-          "weight": 3,
-          "age": 28
+          "age": 29
         }
       ],
-      "source_collected_at": "2026-12-02T03:04:14.533815+00:00"
+      "source_collected_at": "2026-12-03T07:49:57.111806+00:00"
     },
     "port_weather": {
       "key": "port_weather",
-      "score": 0.0,
+      "score": 0.4,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
@@ -451,15 +466,26 @@
       "method": "Seven-day maximum wind and daily precipitation at eight energy ports.",
       "evidence": [
         {
+          "id": "port1090",
+          "name": "Ras Laffan",
+          "country": "Qatar",
+          "lat": 25.90850676482436,
+          "lon": 51.590499257567934,
+          "max_wind_ms": 12.2,
+          "max_precip_24h_mm": 0.8,
+          "pressure": 1.4,
+          "valid_to": "2026-12-10T06:00:00Z"
+        },
+        {
           "id": "port362",
           "name": "Fujayrah Harbor",
           "country": "United Arab Emirates",
           "lat": 25.20017277781963,
           "lon": 56.35942059300059,
-          "max_wind_ms": 9.6,
-          "max_precip_24h_mm": 0.7,
+          "max_wind_ms": 10.9,
+          "max_precip_24h_mm": 0.4,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port1342",
@@ -467,10 +493,10 @@
           "country": "Qatar",
           "lat": 24.96358830911533,
           "lon": 51.56713164002737,
-          "max_wind_ms": 8.3,
+          "max_wind_ms": 9.5,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port24",
@@ -478,10 +504,10 @@
           "country": "Saudi Arabia",
           "lat": 27.055730142783407,
           "lon": 49.6603902971205,
-          "max_wind_ms": 8.4,
-          "max_precip_24h_mm": 3.7,
+          "max_wind_ms": 9.0,
+          "max_precip_24h_mm": 1.7,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port743",
@@ -489,10 +515,10 @@
           "country": "Kuwait",
           "lat": 29.04554779945024,
           "lon": 48.14514573819061,
-          "max_wind_ms": 10.1,
-          "max_precip_24h_mm": 1.5,
+          "max_wind_ms": 10.3,
+          "max_precip_24h_mm": 0.6,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port1203",
@@ -500,21 +526,10 @@
           "country": "Bahrain",
           "lat": 26.189356457279832,
           "lon": 50.66794163474652,
-          "max_wind_ms": 9.7,
-          "max_precip_24h_mm": 3.0,
+          "max_wind_ms": 10.6,
+          "max_precip_24h_mm": 0.9,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
-        },
-        {
-          "id": "port1090",
-          "name": "Ras Laffan",
-          "country": "Qatar",
-          "lat": 25.90850676482436,
-          "lon": 51.590499257567934,
-          "max_wind_ms": 10.0,
-          "max_precip_24h_mm": 0.3,
-          "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port988",
@@ -522,10 +537,10 @@
           "country": "Oman",
           "lat": 24.511687426479416,
           "lon": 56.61271789820087,
-          "max_wind_ms": 9.2,
+          "max_wind_ms": 9.8,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         },
         {
           "id": "port512",
@@ -533,21 +548,16 @@
           "country": "United Arab Emirates",
           "lat": 24.126975861488557,
           "lon": 52.71021364176625,
-          "max_wind_ms": 8.7,
-          "max_precip_24h_mm": 0.0,
+          "max_wind_ms": 9.9,
+          "max_precip_24h_mm": 0.2,
           "pressure": 0,
-          "valid_to": "2026-12-09T00:00:00Z"
+          "valid_to": "2026-12-10T06:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-02T03:04:14.533815+00:00"
+      "source_collected_at": "2026-12-03T07:49:57.111806+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-03T06:58:54.178097+00:00",
-      "score": 15.0,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-03T19:37:27.319083+00:00",
       "score": 15.0,
@@ -841,6 +851,11 @@
     {
       "generated": "2026-12-02T03:04:14.533815+00:00",
       "score": 37.7,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-03T07:49:57.111806+00:00",
+      "score": 41.1,
       "status": "WATCH"
     }
   ],
