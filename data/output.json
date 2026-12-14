@@ -1,14 +1,18 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-13T21:56:57.300578+00:00",
-    "mode": "live",
+    "generated": "2026-12-14T14:31:45.824277+00:00",
+    "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
     "classification": "energy-flow-disruption-pressure-not-price-or-conflict-probability",
     "coverage": "5/5",
-    "confidence": "HIGH",
-    "source_notes": []
+    "confidence": "MEDIUM",
+    "source_notes": [
+      "chokepoint_flow: retained (RuntimeError)",
+      "energy_port_flow: retained (RuntimeError)",
+      "port_weather: retained (RuntimeError)"
+    ]
   },
   "warning": {
     "score": 20.7,
@@ -25,7 +29,7 @@
       "status": "BASELINE",
       "weight": 0.35,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 3,
       "method": "Seven-day vessel flow versus preceding 28 days at Suez, Bab el-Mandeb and Hormuz.",
       "evidence": [
@@ -63,7 +67,8 @@
           "latest": "2026-12-06"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00"
+      "source_collected_at": "2026-12-13T21:56:57.300578+00:00",
+      "retained_reason": "RuntimeError"
     },
     "energy_port_flow": {
       "key": "energy_port_flow",
@@ -71,7 +76,7 @@
       "status": "WATCH",
       "weight": 0.25,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 12,
       "method": "Energy-port calls: seven-day mean versus preceding 28 days, reliability-shrunk.",
       "evidence": [
@@ -244,7 +249,8 @@
           "latest": "2026-12-04"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00"
+      "source_collected_at": "2026-12-13T21:56:57.300578+00:00",
+      "retained_reason": "RuntimeError"
     },
     "energy_markets": {
       "key": "energy_markets",
@@ -277,7 +283,7 @@
           "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00"
+      "source_collected_at": "2026-12-14T14:31:45.824277+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -288,7 +294,7 @@
       "retained": false,
       "coverage": 30,
       "current_14d_weekly_equivalent": 5.0,
-      "anomaly_z": -0.59,
+      "anomaly_z": -0.28,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -308,7 +314,7 @@
             "network"
           ],
           "weight": 7,
-          "age": 5
+          "age": 6
         },
         {
           "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
@@ -323,7 +329,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 11
+          "age": 12
         },
         {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
@@ -339,7 +345,7 @@
             "network"
           ],
           "weight": 4,
-          "age": 20
+          "age": 21
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -356,7 +362,7 @@
             "designat"
           ],
           "weight": 4,
-          "age": 23
+          "age": 24
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -371,7 +377,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 24
+          "age": 25
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -389,7 +395,7 @@
             "network"
           ],
           "weight": 7.5,
-          "age": 25
+          "age": 26
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -406,10 +412,10 @@
             "network"
           ],
           "weight": 6,
-          "age": 25
+          "age": 26
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00"
+      "source_collected_at": "2026-12-14T14:31:45.824277+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -417,7 +423,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": false,
+      "retained": true,
       "coverage": 8,
       "method": "Seven-day maximum wind and daily precipitation at eight energy ports.",
       "evidence": [
@@ -510,15 +516,11 @@
           "valid_to": "2026-12-20T18:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00"
+      "source_collected_at": "2026-12-13T21:56:57.300578+00:00",
+      "retained_reason": "RuntimeError"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-10T19:51:30.895423+00:00",
-      "score": 22.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-11T06:45:40.162405+00:00",
       "score": 22.8,
@@ -811,6 +813,11 @@
     },
     {
       "generated": "2026-12-13T21:56:57.300578+00:00",
+      "score": 20.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-14T14:31:45.824277+00:00",
       "score": 20.7,
       "status": "BASELINE"
     }
