@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-14T14:31:45.824277+00:00",
+    "generated": "2026-12-15T14:10:10.545461+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -9,17 +9,15 @@
     "coverage": "5/5",
     "confidence": "MEDIUM",
     "source_notes": [
-      "chokepoint_flow: retained (RuntimeError)",
-      "energy_port_flow: retained (RuntimeError)",
-      "port_weather: retained (RuntimeError)"
+      "chokepoint_flow: retained (RuntimeError)"
     ]
   },
   "warning": {
-    "score": 20.7,
-    "raw_score": 20.7,
+    "score": 24.6,
+    "raw_score": 24.6,
     "concurrence_bonus": 0,
     "status": "BASELINE",
-    "headline": "MENA energy-flow disruption pressure is baseline at 20.7/100.",
+    "headline": "MENA energy-flow disruption pressure is baseline at 24.6/100.",
     "interpretation": "The index combines physical chokepoint and port-flow anomalies with independent market, sanctions and forward-weather evidence. It is a screening warning, not a price or conflict probability."
   },
   "components": {
@@ -72,41 +70,27 @@
     },
     "energy_port_flow": {
       "key": "energy_port_flow",
-      "score": 44.2,
-      "status": "WATCH",
+      "score": 59.8,
+      "status": "ELEVATED",
       "weight": 0.25,
       "available": true,
-      "retained": true,
+      "retained": false,
       "coverage": 12,
       "method": "Energy-port calls: seven-day mean versus preceding 28 days, reliability-shrunk.",
       "evidence": [
         {
-          "id": "port24",
-          "name": "Al Jubayl",
-          "country": "Saudi Arabia",
-          "lat": 27.055730142783407,
-          "lon": 49.6603902971205,
-          "recent_mean": 0.9,
-          "baseline_mean": 1.5,
-          "change_pct": -44.2,
+          "id": "port362",
+          "name": "Fujayrah Harbor",
+          "country": "United Arab Emirates",
+          "lat": 25.20017277781963,
+          "lon": 56.35942059300059,
+          "recent_mean": 5.1,
+          "baseline_mean": 8.0,
+          "change_pct": -35.7,
           "direction": "shortfall",
-          "reliability": 0.88,
-          "pressure": 87.6,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port1091",
-          "name": "Ras Tannurah",
-          "country": "Saudi Arabia",
-          "lat": 26.67168923356191,
-          "lon": 50.1229154313664,
-          "recent_mean": 0.3,
-          "baseline_mean": 0.6,
-          "change_pct": -52.9,
-          "direction": "shortfall",
-          "reliability": 0.55,
-          "pressure": 55.1,
-          "latest": "2026-12-04"
+          "reliability": 1,
+          "pressure": 87.8,
+          "latest": "2026-12-11"
         },
         {
           "id": "port1090",
@@ -114,111 +98,13 @@
           "country": "Qatar",
           "lat": 25.90850676482436,
           "lon": 51.590499257567934,
-          "recent_mean": 1.0,
-          "baseline_mean": 1.3,
-          "change_pct": -24.3,
+          "recent_mean": 0.1,
+          "baseline_mean": 1.1,
+          "change_pct": -87.1,
           "direction": "shortfall",
-          "reliability": 0.81,
-          "pressure": 44.9,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port1342",
-          "name": "Umm Said",
-          "country": "Qatar",
-          "lat": 24.96358830911533,
-          "lon": 51.56713164002737,
-          "recent_mean": 0.7,
-          "baseline_mean": 1.0,
-          "change_pct": -25.9,
-          "direction": "shortfall",
-          "reliability": 0.69,
-          "pressure": 41.5,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port108",
-          "name": "Bandar Khomeyni",
-          "country": "Iran, Islamic Republic of",
-          "lat": 30.43566470413471,
-          "lon": 49.06761425480435,
-          "recent_mean": 0.6,
-          "baseline_mean": 0.4,
-          "change_pct": 33.3,
-          "direction": "surge",
-          "reliability": 0.46,
-          "pressure": 37.5,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port362",
-          "name": "Fujayrah Harbor",
-          "country": "United Arab Emirates",
-          "lat": 25.20017277781963,
-          "lon": 56.35942059300059,
-          "recent_mean": 6.9,
-          "baseline_mean": 8.3,
-          "change_pct": -17.6,
-          "direction": "shortfall",
-          "reliability": 1,
-          "pressure": 36.0,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port1203",
-          "name": "Sitrah",
-          "country": "Bahrain",
-          "lat": 26.189356457279832,
-          "lon": 50.66794163474652,
-          "recent_mean": 1.4,
-          "baseline_mean": 1.2,
-          "change_pct": 17.6,
-          "direction": "surge",
-          "reliability": 0.78,
-          "pressure": 28.2,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port988",
-          "name": "Port of Sohar",
-          "country": "Oman",
-          "lat": 24.511687426479416,
-          "lon": 56.61271789820087,
-          "recent_mean": 4.3,
-          "baseline_mean": 4.8,
-          "change_pct": -9.8,
-          "direction": "shortfall",
-          "reliability": 1,
-          "pressure": 13.6,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port512",
-          "name": "Jabal Az Zannah-Ruways",
-          "country": "United Arab Emirates",
-          "lat": 24.126975861488557,
-          "lon": 52.71021364176625,
-          "recent_mean": 0.0,
-          "baseline_mean": 0.0,
-          "change_pct": -100.0,
-          "direction": "shortfall",
-          "reliability": 0.13,
-          "pressure": 13.4,
-          "latest": "2026-12-04"
-        },
-        {
-          "id": "port526",
-          "name": "Ju Aymah LPG Terminal",
-          "country": "Saudi Arabia",
-          "lat": 26.80319051351993,
-          "lon": 49.97698013064791,
-          "recent_mean": 0.0,
-          "baseline_mean": 0.0,
-          "change_pct": -100.0,
-          "direction": "shortfall",
-          "reliability": 0.13,
-          "pressure": 13.4,
-          "latest": "2026-12-04"
+          "reliability": 0.74,
+          "pressure": 74.4,
+          "latest": "2026-12-11"
         },
         {
           "id": "port1341",
@@ -226,13 +112,97 @@
           "country": "Iraq",
           "lat": 30.113784502375854,
           "lon": 47.90182167883439,
-          "recent_mean": 3.6,
-          "baseline_mean": 3.3,
-          "change_pct": 7.5,
+          "recent_mean": 2.6,
+          "baseline_mean": 3.5,
+          "change_pct": -26.5,
+          "direction": "shortfall",
+          "reliability": 1,
+          "pressure": 61.5,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port1091",
+          "name": "Ras Tannurah",
+          "country": "Saudi Arabia",
+          "lat": 26.67168923356191,
+          "lon": 50.1229154313664,
+          "recent_mean": 0.6,
+          "baseline_mean": 0.4,
+          "change_pct": 33.3,
+          "direction": "surge",
+          "reliability": 0.46,
+          "pressure": 37.5,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port108",
+          "name": "Bandar Khomeyni",
+          "country": "Iran, Islamic Republic of",
+          "lat": 30.43566470413471,
+          "lon": 49.06761425480435,
+          "recent_mean": 0.4,
+          "baseline_mean": 0.6,
+          "change_pct": -25.0,
+          "direction": "shortfall",
+          "reliability": 0.53,
+          "pressure": 30.5,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port988",
+          "name": "Port of Sohar",
+          "country": "Oman",
+          "lat": 24.511687426479416,
+          "lon": 56.61271789820087,
+          "recent_mean": 5.1,
+          "baseline_mean": 4.5,
+          "change_pct": 13.4,
           "direction": "surge",
           "reliability": 1,
-          "pressure": 7.2,
-          "latest": "2026-12-04"
+          "pressure": 24.0,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port24",
+          "name": "Al Jubayl",
+          "country": "Saudi Arabia",
+          "lat": 27.055730142783407,
+          "lon": 49.6603902971205,
+          "recent_mean": 1.1,
+          "baseline_mean": 1.3,
+          "change_pct": -13.5,
+          "direction": "shortfall",
+          "reliability": 0.81,
+          "pressure": 19.8,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port1203",
+          "name": "Sitrah",
+          "country": "Bahrain",
+          "lat": 26.189356457279832,
+          "lon": 50.66794163474652,
+          "recent_mean": 1.1,
+          "baseline_mean": 1.3,
+          "change_pct": -11.1,
+          "direction": "shortfall",
+          "reliability": 0.8,
+          "pressure": 14.0,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port1342",
+          "name": "Umm Said",
+          "country": "Qatar",
+          "lat": 24.96358830911533,
+          "lon": 51.56713164002737,
+          "recent_mean": 1.0,
+          "baseline_mean": 0.9,
+          "change_pct": 7.7,
+          "direction": "surge",
+          "reliability": 0.68,
+          "pressure": 5.2,
+          "latest": "2026-12-11"
         },
         {
           "id": "port743",
@@ -246,11 +216,38 @@
           "direction": "insufficient",
           "reliability": 0,
           "pressure": 0,
-          "latest": "2026-12-04"
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port512",
+          "name": "Jabal Az Zannah-Ruways",
+          "country": "United Arab Emirates",
+          "lat": 24.126975861488557,
+          "lon": 52.71021364176625,
+          "recent_mean": 0.0,
+          "baseline_mean": 0.0,
+          "change_pct": 0,
+          "direction": "insufficient",
+          "reliability": 0,
+          "pressure": 0,
+          "latest": "2026-12-11"
+        },
+        {
+          "id": "port526",
+          "name": "Ju Aymah LPG Terminal",
+          "country": "Saudi Arabia",
+          "lat": 26.80319051351993,
+          "lon": 49.97698013064791,
+          "recent_mean": 0.0,
+          "baseline_mean": 0.0,
+          "change_pct": 0,
+          "direction": "insufficient",
+          "reliability": 0,
+          "pressure": 0,
+          "latest": "2026-12-11"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00",
-      "retained_reason": "RuntimeError"
+      "source_collected_at": "2026-12-15T14:10:10.545461+00:00"
     },
     "energy_markets": {
       "key": "energy_markets",
@@ -283,7 +280,7 @@
           "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
         }
       ],
-      "source_collected_at": "2026-12-14T14:31:45.824277+00:00"
+      "source_collected_at": "2026-12-15T14:10:10.545461+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -292,9 +289,9 @@
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 30,
+      "coverage": 29,
       "current_14d_weekly_equivalent": 5.0,
-      "anomaly_z": -0.28,
+      "anomaly_z": -0.42,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [
         {
@@ -314,7 +311,7 @@
             "network"
           ],
           "weight": 7,
-          "age": 6
+          "age": 7
         },
         {
           "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
@@ -329,7 +326,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 12
+          "age": 13
         },
         {
           "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
@@ -345,7 +342,7 @@
             "network"
           ],
           "weight": 4,
-          "age": 21
+          "age": 22
         },
         {
           "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
@@ -362,7 +359,7 @@
             "designat"
           ],
           "weight": 4,
-          "age": 24
+          "age": 25
         },
         {
           "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
@@ -377,7 +374,7 @@
             "designat"
           ],
           "weight": 3,
-          "age": 25
+          "age": 26
         },
         {
           "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
@@ -395,7 +392,7 @@
             "network"
           ],
           "weight": 7.5,
-          "age": 26
+          "age": 27
         },
         {
           "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
@@ -412,10 +409,10 @@
             "network"
           ],
           "weight": 6,
-          "age": 26
+          "age": 27
         }
       ],
-      "source_collected_at": "2026-12-14T14:31:45.824277+00:00"
+      "source_collected_at": "2026-12-15T14:10:10.545461+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -423,7 +420,7 @@
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
-      "retained": true,
+      "retained": false,
       "coverage": 8,
       "method": "Seven-day maximum wind and daily precipitation at eight energy ports.",
       "evidence": [
@@ -433,10 +430,10 @@
           "country": "United Arab Emirates",
           "lat": 25.20017277781963,
           "lon": 56.35942059300059,
-          "max_wind_ms": 9.9,
+          "max_wind_ms": 9.5,
           "max_precip_24h_mm": 0.1,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1342",
@@ -447,7 +444,7 @@
           "max_wind_ms": 8.1,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port24",
@@ -455,10 +452,10 @@
           "country": "Saudi Arabia",
           "lat": 27.055730142783407,
           "lon": 49.6603902971205,
-          "max_wind_ms": 7.7,
-          "max_precip_24h_mm": 0.2,
+          "max_wind_ms": 7.9,
+          "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port743",
@@ -466,10 +463,10 @@
           "country": "Kuwait",
           "lat": 29.04554779945024,
           "lon": 48.14514573819061,
-          "max_wind_ms": 7.9,
-          "max_precip_24h_mm": 3.3,
+          "max_wind_ms": 6.9,
+          "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1203",
@@ -477,10 +474,10 @@
           "country": "Bahrain",
           "lat": 26.189356457279832,
           "lon": 50.66794163474652,
-          "max_wind_ms": 7.9,
+          "max_wind_ms": 9.6,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1090",
@@ -488,10 +485,10 @@
           "country": "Qatar",
           "lat": 25.90850676482436,
           "lon": 51.590499257567934,
-          "max_wind_ms": 11.9,
-          "max_precip_24h_mm": 0.2,
+          "max_wind_ms": 11.0,
+          "max_precip_24h_mm": 0.1,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port988",
@@ -499,10 +496,10 @@
           "country": "Oman",
           "lat": 24.511687426479416,
           "lon": 56.61271789820087,
-          "max_wind_ms": 9.3,
-          "max_precip_24h_mm": 0.0,
+          "max_wind_ms": 8.7,
+          "max_precip_24h_mm": 0.1,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port512",
@@ -510,22 +507,16 @@
           "country": "United Arab Emirates",
           "lat": 24.126975861488557,
           "lon": 52.71021364176625,
-          "max_wind_ms": 8.2,
-          "max_precip_24h_mm": 0.0,
+          "max_wind_ms": 8.8,
+          "max_precip_24h_mm": 0.1,
           "pressure": 0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-13T21:56:57.300578+00:00",
-      "retained_reason": "RuntimeError"
+      "source_collected_at": "2026-12-15T14:10:10.545461+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-11T06:45:40.162405+00:00",
-      "score": 22.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-11T19:43:34.937922+00:00",
       "score": 22.8,
@@ -819,6 +810,11 @@
     {
       "generated": "2026-12-14T14:31:45.824277+00:00",
       "score": 20.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-15T14:10:10.545461+00:00",
+      "score": 24.6,
       "status": "BASELINE"
     }
   ],
