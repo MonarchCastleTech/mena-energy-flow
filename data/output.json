@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-18T22:11:38.127396+00:00",
+    "generated": "2026-12-19T05:28:27.412735+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -13,11 +13,11 @@
     ]
   },
   "warning": {
-    "score": 49.0,
-    "raw_score": 49.0,
+    "score": 45.2,
+    "raw_score": 45.2,
     "concurrence_bonus": 0,
     "status": "ELEVATED",
-    "headline": "MENA energy-flow disruption pressure is elevated at 49.0/100.",
+    "headline": "MENA energy-flow disruption pressure is elevated at 45.2/100.",
     "interpretation": "The index combines physical chokepoint and port-flow anomalies with independent market, sanctions and forward-weather evidence. It is a screening warning, not a price or conflict probability."
   },
   "components": {
@@ -65,7 +65,7 @@
           "latest": "2026-12-13"
         }
       ],
-      "source_collected_at": "2026-12-18T22:11:38.127396+00:00"
+      "source_collected_at": "2026-12-19T05:28:27.412735+00:00"
     },
     "energy_port_flow": {
       "key": "energy_port_flow",
@@ -246,7 +246,7 @@
           "latest": "2026-12-11"
         }
       ],
-      "source_collected_at": "2026-12-18T22:11:38.127396+00:00"
+      "source_collected_at": "2026-12-19T05:28:27.412735+00:00"
     },
     "energy_markets": {
       "key": "energy_markets",
@@ -284,212 +284,21 @@
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
-      "score": 38.6,
-      "status": "WATCH",
+      "score": 0.0,
+      "status": "BASELINE",
       "weight": 0.1,
       "available": true,
       "retained": false,
-      "coverage": 31,
-      "current_14d_weekly_equivalent": 18.75,
-      "anomaly_z": 1.04,
+      "coverage": 0,
+      "current_14d_weekly_equivalent": 0.0,
+      "anomaly_z": 0,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
-      "evidence": [
-        {
-          "title": "Sanctioning Irans Trade in Petroleum Products and Petrochemical Products",
-          "action": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-          "date": "2026-12-18",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [
-            "petroleum"
-          ],
-          "action_terms": [
-            "sanction",
-            "designat",
-            "terror",
-            "petroleum"
-          ],
-          "weight": 9.5,
-          "age": 0
-        },
-        {
-          "title": "Terrorist Designation of Maniac Murder Cult",
-          "action": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-          "date": "2026-12-18",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat",
-            "terror"
-          ],
-          "weight": 5,
-          "age": 0
-        },
-        {
-          "title": "Further Sanctions on the Cuban Regime's Financial Facilitators and Economic Enablers",
-          "action": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-          "date": "2026-12-18",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "sanction",
-            "designat",
-            "terror"
-          ],
-          "weight": 6.5,
-          "age": 0
-        },
-        {
-          "title": "Operation Economic Outcast Continues with Sanctions Targeting Iran's Trade of Petroleum Products and Petrochemical Products",
-          "action": "Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Amended Russia-related General Licenses and Frequently Asked Questions",
-          "date": "2026-12-18",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [
-            "petroleum"
-          ],
-          "action_terms": [
-            "sanction",
-            "designat",
-            "terror",
-            "petroleum"
-          ],
-          "weight": 9.5,
-          "age": 0
-        },
-        {
-          "title": "Operation Economic Outcast Targets Major Oil Network",
-          "action": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
-          "date": "2026-12-08",
-          "url": "https://home.treasury.gov/news/press-releases/sb0706/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [
-            "oil"
-          ],
-          "action_terms": [
-            "designat",
-            "terror",
-            "network"
-          ],
-          "weight": 7,
-          "age": 10
-        },
-        {
-          "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-          "action": "Iran-related Designation",
-          "date": "2026-12-02",
-          "url": "https://home.treasury.gov/news/press-releases/sb0702/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat"
-          ],
-          "weight": 3,
-          "age": 16
-        },
-        {
-          "title": "Operation Economic Outcast Disrupts Iran's Global Shadow Banking Networks",
-          "action": "Iran-related Designations",
-          "date": "2026-11-23",
-          "url": "https://home.treasury.gov/news/press-releases/sb0699/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat",
-            "network"
-          ],
-          "weight": 4,
-          "age": 25
-        },
-        {
-          "title": "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran's Oil Sector for Personal Gain",
-          "action": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
-          "date": "2026-11-20",
-          "url": "https://home.treasury.gov/news/press-releases/sb0697/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [
-            "oil"
-          ],
-          "action_terms": [
-            "designat"
-          ],
-          "weight": 4,
-          "age": 28
-        },
-        {
-          "title": "CHART - Comanchero Outlaw Motorcycle Gang - November 2026",
-          "action": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
-          "date": "2026-11-19",
-          "url": "https://ofac.treasury.gov/media/937341/download?inline",
-          "region_terms": [
-            "oman"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat"
-          ],
-          "weight": 3,
-          "age": 29
-        },
-        {
-          "title": "U.S. Sanctions Hizballah Front Organization and Iran-Backed Financial Network",
-          "action": "Counter Terrorism Designations",
-          "date": "2026-11-18",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-hizballah-front-organization-and-iran-backed-financial-network/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "sanction",
-            "designat",
-            "terror",
-            "network"
-          ],
-          "weight": 7.5,
-          "age": 30
-        },
-        {
-          "title": "Operation Economic Outcast Targets Iran's Proxy Networks",
-          "action": "Counter Terrorism Designations",
-          "date": "2026-11-18",
-          "url": "https://home.treasury.gov/news/press-releases/sb0692/",
-          "region_terms": [
-            "iran"
-          ],
-          "energy_terms": [],
-          "action_terms": [
-            "designat",
-            "terror",
-            "network"
-          ],
-          "weight": 6,
-          "age": 30
-        }
-      ],
-      "source_collected_at": "2026-12-18T22:11:38.127396+00:00"
+      "evidence": [],
+      "source_collected_at": "2026-12-19T05:28:27.412735+00:00"
     },
     "port_weather": {
       "key": "port_weather",
-      "score": 3.3,
+      "score": 4.7,
       "status": "BASELINE",
       "weight": 0.1,
       "available": true,
@@ -503,10 +312,10 @@
           "country": "Qatar",
           "lat": 25.90850676482436,
           "lon": 51.590499257567934,
-          "max_wind_ms": 13.6,
+          "max_wind_ms": 14.1,
           "max_precip_24h_mm": 0.0,
-          "pressure": 11.4,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "pressure": 15.0,
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port1203",
@@ -514,10 +323,10 @@
           "country": "Bahrain",
           "lat": 26.189356457279832,
           "lon": 50.66794163474652,
-          "max_wind_ms": 12.2,
+          "max_wind_ms": 12.4,
           "max_precip_24h_mm": 0.0,
-          "pressure": 1.4,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "pressure": 2.9,
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port362",
@@ -525,10 +334,10 @@
           "country": "United Arab Emirates",
           "lat": 25.20017277781963,
           "lon": 56.35942059300059,
-          "max_wind_ms": 9.8,
+          "max_wind_ms": 10.2,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port1342",
@@ -536,10 +345,10 @@
           "country": "Qatar",
           "lat": 24.96358830911533,
           "lon": 51.56713164002737,
-          "max_wind_ms": 9.8,
+          "max_wind_ms": 9.6,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port24",
@@ -547,10 +356,10 @@
           "country": "Saudi Arabia",
           "lat": 27.055730142783407,
           "lon": 49.6603902971205,
-          "max_wind_ms": 10.7,
+          "max_wind_ms": 10.5,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port743",
@@ -558,10 +367,10 @@
           "country": "Kuwait",
           "lat": 29.04554779945024,
           "lon": 48.14514573819061,
-          "max_wind_ms": 9.4,
+          "max_wind_ms": 9.6,
           "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port988",
@@ -569,10 +378,10 @@
           "country": "Oman",
           "lat": 24.511687426479416,
           "lon": 56.61271789820087,
-          "max_wind_ms": 11.3,
-          "max_precip_24h_mm": 0.2,
+          "max_wind_ms": 11.9,
+          "max_precip_24h_mm": 0.0,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         },
         {
           "id": "port512",
@@ -580,21 +389,16 @@
           "country": "United Arab Emirates",
           "lat": 24.126975861488557,
           "lon": 52.71021364176625,
-          "max_wind_ms": 10.7,
-          "max_precip_24h_mm": 1.9,
+          "max_wind_ms": 11.3,
+          "max_precip_24h_mm": 2.6,
           "pressure": 0,
-          "valid_to": "2026-12-25T18:00:00Z"
+          "valid_to": "2026-12-26T00:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-18T22:11:38.127396+00:00"
+      "source_collected_at": "2026-12-19T05:28:27.412735+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-15T06:48:48.839567+00:00",
-      "score": 18.9,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-15T18:57:45.987029+00:00",
       "score": 18.9,
@@ -888,6 +692,11 @@
     {
       "generated": "2026-12-18T22:11:38.127396+00:00",
       "score": 49.0,
+      "status": "ELEVATED"
+    },
+    {
+      "generated": "2026-12-19T05:28:27.412735+00:00",
+      "score": 45.2,
       "status": "ELEVATED"
     }
   ],
