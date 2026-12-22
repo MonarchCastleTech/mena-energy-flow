@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-22T00:48:58.726315+00:00",
+    "generated": "2026-12-22T14:21:57.007306+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
@@ -283,7 +283,7 @@
           "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
         }
       ],
-      "source_collected_at": "2026-12-22T00:48:58.726315+00:00"
+      "source_collected_at": "2026-12-22T14:21:57.007306+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -297,7 +297,7 @@
       "anomaly_z": 0,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-22T00:48:58.726315+00:00"
+      "source_collected_at": "2026-12-22T14:21:57.007306+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -403,11 +403,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-19T20:48:18.163372+00:00",
-      "score": 38.8,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-20T07:29:42.190334+00:00",
       "score": 38.5,
@@ -700,6 +695,11 @@
     },
     {
       "generated": "2026-12-22T00:48:58.726315+00:00",
+      "score": 44.8,
+      "status": "WATCH"
+    },
+    {
+      "generated": "2026-12-22T14:21:57.007306+00:00",
       "score": 44.8,
       "status": "WATCH"
     }
