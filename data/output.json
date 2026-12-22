@@ -1,26 +1,25 @@
 {
   "meta": {
     "project": "mena-energy-flow",
-    "generated": "2026-12-21T15:48:12.844867+00:00",
+    "generated": "2026-12-22T00:48:58.726315+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–14 days",
     "classification": "energy-flow-disruption-pressure-not-price-or-conflict-probability",
-    "coverage": "4/5",
+    "coverage": "5/5",
     "confidence": "MEDIUM",
     "source_notes": [
       "chokepoint_flow: retained (RuntimeError)",
       "energy_port_flow: retained (RuntimeError)",
-      "energy_markets: unavailable (HTTPError)",
       "port_weather: retained (RuntimeError)"
     ]
   },
   "warning": {
-    "score": 45.2,
-    "raw_score": 45.2,
+    "score": 44.8,
+    "raw_score": 44.8,
     "concurrence_bonus": 0,
-    "status": "ELEVATED",
-    "headline": "MENA energy-flow disruption pressure is elevated at 45.2/100.",
+    "status": "WATCH",
+    "headline": "MENA energy-flow disruption pressure is watch at 44.8/100.",
     "interpretation": "The index combines physical chokepoint and port-flow anomalies with independent market, sanctions and forward-weather evidence. It is a screening warning, not a price or conflict probability."
   },
   "components": {
@@ -255,14 +254,36 @@
     },
     "energy_markets": {
       "key": "energy_markets",
-      "score": null,
-      "status": "UNAVAILABLE",
+      "score": 42.9,
+      "status": "WATCH",
       "weight": 0.2,
-      "available": false,
+      "available": true,
       "retained": false,
-      "coverage": 0,
-      "evidence": [],
-      "error": "HTTPError"
+      "coverage": 2,
+      "method": "Absolute robust-z of five-observation Brent and one-month gas returns.",
+      "evidence": [
+        {
+          "id": "DCOILBRENTEU",
+          "label": "Brent crude",
+          "latest_date": "2026-12-15",
+          "latest_value": 83.33,
+          "change_pct": -17.79,
+          "robust_z": -2.03,
+          "score": 61.3,
+          "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+        },
+        {
+          "id": "PNGASEUUSDM",
+          "label": "European natural gas",
+          "latest_date": "2026-11-01",
+          "latest_value": 28.43,
+          "change_pct": -0.7,
+          "robust_z": -0.1,
+          "score": 0,
+          "url": "https://fred.stlouisfed.org/series/PNGASEUUSDM"
+        }
+      ],
+      "source_collected_at": "2026-12-22T00:48:58.726315+00:00"
     },
     "regional_sanctions": {
       "key": "regional_sanctions",
@@ -276,7 +297,7 @@
       "anomaly_z": 0,
       "method": "MENA-linked OFAC action velocity over 14 days versus 12 prior weeks.",
       "evidence": [],
-      "source_collected_at": "2026-12-21T15:48:12.844867+00:00"
+      "source_collected_at": "2026-12-22T00:48:58.726315+00:00"
     },
     "port_weather": {
       "key": "port_weather",
@@ -382,11 +403,6 @@
     }
   },
   "history": [
-    {
-      "generated": "2026-11-19T07:38:49.655582+00:00",
-      "score": 37.5,
-      "status": "WATCH"
-    },
     {
       "generated": "2026-11-19T20:48:18.163372+00:00",
       "score": 38.8,
@@ -681,6 +697,11 @@
       "generated": "2026-12-21T15:48:12.844867+00:00",
       "score": 45.2,
       "status": "ELEVATED"
+    },
+    {
+      "generated": "2026-12-22T00:48:58.726315+00:00",
+      "score": 44.8,
+      "status": "WATCH"
     }
   ],
   "sources": [
